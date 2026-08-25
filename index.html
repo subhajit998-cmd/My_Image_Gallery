@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Sheet — Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="sprockets top"></div>
+
+  <div class="eyebrow">VISUAL ARCHIVE · ROLL 01</div>
+
+  <h1>
+    Moments <em>Captured</em>
+  </h1>
+
+  <p class="sub">
+    A curated collection of moments, memories, and frames.
+    Explore the archive, open any photograph full-size, and move
+    through the gallery one frame at a time.
+  </p>
+
+  <div class="header-meta">
+    <span>36 EXPOSURES</span>
+    <span>•</span>
+    <span>VISUAL STORIES</span>
+  </div>
+
+  <div class="sprockets bottom"></div>
+</header>
+
+<div class="filters" id="filters"></div>
+
+<div class="gallery" id="gallery"></div>
+
+<footer>— END OF ROLL —</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose">&times;</button>
+  <div class="lb-index" id="lbIndex"></div>
+  <button class="lb-btn lb-prev" id="lbPrev">&#8249;</button>
+  <div class="lightbox-stage">
+    <img id="lbImg" src="" alt="">
+    <div class="lightbox-caption">
+      <div class="title" id="lbTitle"></div>
+      <div id="lbMeta"></div>
+    </div>
+  </div>
+  <button class="lb-btn lb-next" id="lbNext">&#8250;</button>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
