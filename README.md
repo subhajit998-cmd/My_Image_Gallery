@@ -16,4 +16,4 @@ My Image Gallery is a simple, responsive web project that displays images with c
 
 ## How to Run
 1. Clone the repository:
-   git clone https://github.com/username/My_Image_Gallery.git
+   https://subhajit998-cmd.github.io/My_Image_Gallery/
